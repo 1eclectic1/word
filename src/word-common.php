@@ -169,8 +169,19 @@ function compile_telemetry_analytics(string $userUid): void {
         $dbError = $e->getMessage();
     }
 }
-function record_game_telemetry(string $userUid, string $secret, string $outcome, int $turnsTaken): void {
+ function record_game_telemetry(string $userUid, string $secret, string $outcome, int $turnsTaken): void {
     global $dbError;
+
+    // 1. Capture the network and browser platform profile fields
+    $ip_address = $_SERVER['REMOTE_ADDR'] ?? 'unknown';
+
+    // Dissect reverse proxy headers if behind an encrypted load balancer or forwarding layer
+    if (!empty($_SERVER['HTTP_X_FORWARDED_FOR'])) {
+        $ip_parts = explode(',', $_SERVER['HTTP_X_FORWARDED_FOR']);
+        $ip_address = trim($ip_parts[0]);
+    }
+
+    $user_agent = $_SERVER['HTTP_USER_AGENT'] ?? 'unknown';
 
     // Never record the same secret twice for this user
     try {
@@ -185,10 +196,13 @@ function record_game_telemetry(string $userUid, string $secret, string $outcome,
             return; // already recorded
         }
 
+        // 2. UPDATED QUERY: Append the new structural fields to columns list and value bindings
         $stmt = $db->prepare(
-            "INSERT INTO game_history (cookie_uid, secret_word, outcome, turns_taken) VALUES (?, ?, ?, ?)"
+            "INSERT INTO game_history (cookie_uid, secret_word, outcome, turns_taken, ip_address, user_agent) VALUES (?, ?, ?, ?, ?, ?)"
         );
-        $stmt->execute([$userUid, $secret, $outcome, $turnsTaken]);
+        
+        // 3. UPDATED BINDING: Map telemetry variables cleanly into positional slots 5 and 6
+        $stmt->execute([$userUid, $secret, $outcome, $turnsTaken, $ip_address, $user_agent]);
 
         // Refresh the in-memory stats so the current page shows the new numbers
         compile_telemetry_analytics($userUid);

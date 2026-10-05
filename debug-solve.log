@@ -41,3 +41,658 @@
 05:47:44 POST received. guess=[corky]  history-before=1
 05:47:44 colors for turn 1 = green,gray,gray,yellow,gray
 05:47:44 SUCCESS. history-after=2
+14:08:37 POST received. guess=[NULL]  history-before=0
+14:47:48 POST received. guess=[NULL]  history-before=0
+06:40:55 POST received. guess=[NULL]  history-before=0
+06:40:56 POST received. guess=[NULL]  history-before=0
+06:40:56 POST received. guess=[NULL]  history-before=0
+06:41:11 POST received. guess=[slate]  history-before=0
+06:41:11 colors for turn 0 = gray,gray,yellow,gray,gray
+06:41:11 SUCCESS. history-after=1
+06:42:20 POST received. guess=[corny]  history-before=1
+06:42:20 colors for turn 1 = green,yellow,gray,yellow,gray
+06:42:20 SUCCESS. history-after=2
+08:33:20 POST received. guess=[corny]  history-before=0
+08:33:20 colors for turn 0 = gray,gray,yellow,gray,gray
+08:33:20 SUCCESS. history-after=1
+08:33:26 POST received. guess=[NULL]  history-before=0
+08:33:47 POST received. guess=[slate]  history-before=0
+08:33:47 colors for turn 0 = gray,gray,gray,yellow,gray
+08:33:47 SUCCESS. history-after=1
+08:34:05 POST received. guess=[corny]  history-before=1
+08:34:05 colors for turn 1 = yellow,gray,gray,yellow,gray
+08:34:05 SUCCESS. history-after=2
+08:35:39 POST received. guess=[tunic]  history-before=2
+08:35:39 colors for turn 2 = yellow,yellow,yellow,gray,yellow
+08:35:39 SUCCESS. history-after=3
+05:58:34 POST received. guess=[tunic]  history-before=0
+05:58:34 colors for turn 0 = gray,gray,gray,yellow,gray
+05:58:34 SUCCESS. history-after=1
+05:58:38 POST received. guess=[NULL]  history-before=0
+05:58:51 POST received. guess=[slate]  history-before=0
+05:58:51 colors for turn 0 = gray,gray,gray,gray,gray
+05:58:51 SUCCESS. history-after=1
+05:58:55 POST received. guess=[NULL]  history-before=0
+05:59:12 POST received. guess=[slate]  history-before=0
+05:59:12 colors for turn 0 = gray,gray,gray,yellow,yellow
+05:59:12 SUCCESS. history-after=1
+05:59:31 POST received. guess=[corny]  history-before=1
+05:59:31 colors for turn 1 = gray,gray,gray,yellow,gray
+05:59:31 SUCCESS. history-after=2
+06:00:21 POST received. guess=[humid]  history-before=2
+06:00:21 colors for turn 2 = gray,gray,gray,gray,gray
+06:00:21 SUCCESS. history-after=3
+17:43:19 POST received. guess=[humid]  history-before=0
+17:43:19 colors for turn 0 = gray,gray,gray,yellow,yellow
+17:43:19 SUCCESS. history-after=1
+06:29:48 POST received. guess=[NULL]  history-before=0
+06:30:44 POST received. guess=[NULL]  history-before=0
+06:30:46 POST received. guess=[NULL]  history-before=0
+06:30:57 POST received. guess=[slate]  history-before=0
+06:30:57 colors for turn 0 = gray,green,gray,gray,gray
+06:30:57 SUCCESS. history-after=1
+06:31:19 POST received. guess=[porny]  history-before=1
+06:31:19 colors for turn 1 = gray,yellow,gray,gray,gray
+06:31:19 SUCCESS. history-after=2
+06:31:49 POST received. guess=[humid]  history-before=2
+06:31:49 colors for turn 2 = gray,gray,gray,gray,green
+06:31:49 SUCCESS. history-after=3
+14:37:13 POST received. guess=[humid]  history-before=0
+14:37:13 colors for turn 0 = gray,green,gray,gray,gray
+14:37:13 SUCCESS. history-after=1
+14:37:16 POST received. guess=[NULL]  history-before=0
+06:36:26 POST received. guess=[NULL]  history-before=0
+06:36:27 POST received. guess=[NULL]  history-before=0
+06:36:28 POST received. guess=[NULL]  history-before=0
+06:38:33 POST received. guess=[slate]  history-before=0
+06:38:33 colors for turn 0 = gray,yellow,gray,yellow,yellow
+06:38:33 SUCCESS. history-after=1
+06:39:12 POST received. guess=[porny]  history-before=1
+06:39:12 colors for turn 1 = gray,gray,gray,yellow,gray
+06:39:12 SUCCESS. history-after=2
+05:52:10 POST received. guess=[porny]  history-before=0
+05:52:10 colors for turn 0 = gray,yellow,gray,yellow,yellow
+05:52:10 SUCCESS. history-after=1
+05:52:15 POST received. guess=[NULL]  history-before=0
+05:53:39 POST received. guess=[slate]  history-before=0
+05:53:39 colors for turn 0 = gray,gray,gray,gray,yellow
+05:53:39 SUCCESS. history-after=1
+05:53:57 POST received. guess=[porny]  history-before=1
+05:53:57 colors for turn 1 = gray,gray,yellow,gray,gray
+05:53:57 SUCCESS. history-after=2
+05:54:46 POST received. guess=[humid]  history-before=2
+05:54:46 colors for turn 2 = gray,gray,green,green,gray
+05:54:46 SUCCESS. history-after=3
+05:37:55 POST received. guess=[humid]  history-before=0
+05:37:55 colors for turn 0 = gray,gray,gray,gray,yellow
+05:37:55 SUCCESS. history-after=1
+05:37:56 POST received. guess=[NULL]  history-before=0
+05:37:58 POST received. guess=[NULL]  history-before=0
+05:38:25 POST received. guess=[slate]  history-before=0
+05:38:25 colors for turn 0 = gray,yellow,gray,gray,yellow
+05:38:25 SUCCESS. history-after=1
+05:39:09 POST received. guess=[porny]  history-before=1
+05:39:09 colors for turn 1 = gray,gray,yellow,gray,gray
+05:39:09 SUCCESS. history-after=2
+05:40:10 POST received. guess=[mucid]  history-before=2
+05:40:10 colors for turn 2 = gray,green,gray,gray,gray
+05:40:10 SUCCESS. history-after=3
+06:27:43 POST received. guess=[mucid]  history-before=0
+06:27:43 colors for turn 0 = gray,yellow,gray,gray,yellow
+06:27:43 SUCCESS. history-after=1
+06:27:45 POST received. guess=[NULL]  history-before=0
+07:02:41 POST received. guess=[NULL]  history-before=0
+06:31:07 POST received. guess=[NULL]  history-before=0
+06:32:57 POST received. guess=[slate]  history-before=0
+06:32:57 colors for turn 0 = yellow,gray,gray,yellow,gray
+06:32:57 SUCCESS. history-after=1
+06:33:09 POST received. guess=[porny]  history-before=1
+06:33:09 colors for turn 1 = gray,green,gray,gray,gray
+06:33:09 SUCCESS. history-after=2
+06:34:08 POST received. guess=[mucid]  history-before=2
+06:34:08 colors for turn 2 = gray,gray,gray,yellow,gray
+06:34:08 SUCCESS. history-after=3
+06:46:38 POST received. guess=[NULL]  history-before=0
+06:46:59 POST received. guess=[ocean]  history-before=0
+06:46:59 colors for turn 0 = gray,yellow,yellow,green,green
+06:46:59 SUCCESS. history-after=1
+06:47:59 POST received. guess=[NULL]  history-before=0
+06:48:16 POST received. guess=[stone]  history-before=0
+06:48:16 colors for turn 0 = yellow,yellow,gray,yellow,green
+06:48:16 SUCCESS. history-after=1
+06:48:59 POST received. guess=[NULL]  history-before=0
+06:49:20 POST received. guess=[coral]  history-before=0
+06:49:20 colors for turn 0 = green,gray,green,gray,yellow
+06:49:20 SUCCESS. history-after=1
+06:50:02 POST received. guess=[NULL]  history-before=0
+06:50:18 POST received. guess=[beach]  history-before=0
+06:50:18 colors for turn 0 = green,gray,green,gray,green
+06:50:18 SUCCESS. history-after=1
+12:48:50 POST received. guess=[beach]  history-before=0
+12:48:50 colors for turn 0 = green,gray,green,gray,green
+12:48:50 SUCCESS. history-after=1
+12:48:53 POST received. guess=[NULL]  history-before=0
+07:15:29 POST received. guess=[NULL]  history-before=0
+07:15:51 POST received. guess=[irate]  history-before=0
+07:15:51 colors for turn 0 = gray,yellow,yellow,gray,yellow
+07:15:51 SUCCESS. history-after=1
+07:16:40 POST received. guess=[ponks]  history-before=1
+07:16:40 colors for turn 1 = gray,gray,gray,gray,gray
+07:16:40 SUCCESS. history-after=2
+07:17:47 POST received. guess=[bulgy]  history-before=2
+07:17:47 colors for turn 2 = gray,gray,gray,yellow,gray
+07:17:47 SUCCESS. history-after=3
+07:19:00 POST received. guess=[gamer]  history-before=3
+07:19:00 colors for turn 3 = yellow,green,gray,green,green
+07:19:00 SUCCESS. history-after=4
+07:39:51 POST received. guess=[gamer]  history-before=0
+07:39:51 colors for turn 0 = gray,yellow,yellow,gray,yellow
+07:39:51 SUCCESS. history-after=1
+07:39:53 POST received. guess=[NULL]  history-before=0
+07:41:02 POST received. guess=[slate]  history-before=0
+07:41:02 colors for turn 0 = green,gray,gray,gray,gray
+07:41:02 SUCCESS. history-after=1
+07:41:47 POST received. guess=[corny]  history-before=1
+07:41:47 colors for turn 1 = gray,green,gray,gray,green
+07:41:47 SUCCESS. history-after=2
+07:58:15 POST received. guess=[NULL]  history-before=0
+08:47:08 POST received. guess=[NULL]  history-before=0
+18:32:37 POST received. guess=[NULL]  history-before=0
+07:21:33 POST received. guess=[NULL]  history-before=0
+07:41:30 POST received. guess=[slate]  history-before=0
+07:41:30 colors for turn 0 = gray,gray,gray,gray,green
+07:41:30 SUCCESS. history-after=1
+07:41:39 POST received. guess=[corny]  history-before=1
+07:41:39 colors for turn 1 = gray,gray,gray,gray,gray
+07:41:39 SUCCESS. history-after=2
+07:42:17 POST received. guess=[humid]  history-before=2
+07:42:17 colors for turn 2 = gray,gray,gray,yellow,gray
+07:42:17 SUCCESS. history-after=3
+08:44:17 POST received. guess=[humid]  history-before=0
+08:44:17 colors for turn 0 = gray,gray,gray,gray,green
+08:44:17 SUCCESS. history-after=1
+08:44:19 POST received. guess=[NULL]  history-before=0
+08:44:32 POST received. guess=[slate]  history-before=0
+08:44:32 colors for turn 0 = gray,gray,gray,gray,green
+08:44:32 SUCCESS. history-after=1
+08:45:02 POST received. guess=[bonie]  history-before=1
+08:45:02 colors for turn 1 = green,gray,gray,yellow,green
+08:45:02 SUCCESS. history-after=2
+08:45:43 POST received. guess=[bride]  history-before=2
+08:45:43 colors for turn 2 = green,gray,green,gray,green
+08:45:43 SUCCESS. history-after=3
+08:46:03 POST received. guess=[beige]  history-before=3
+08:46:03 colors for turn 3 = green,green,green,green,green
+08:46:03 ALL GREEN – marked as solved
+08:46:03 SUCCESS. history-after=4
+08:47:18 POST received. guess=[NULL]  history-before=0
+13:35:53 POST received. guess=[NULL]  history-before=0
+06:24:48 POST received. guess=[NULL]  history-before=0
+06:25:00 POST received. guess=[slate]  history-before=0
+06:25:00 colors for turn 0 = gray,green,gray,gray,gray
+06:25:00 SUCCESS. history-after=1
+06:26:15 POST received. guess=[porky]  history-before=1
+06:26:15 colors for turn 1 = gray,gray,gray,gray,gray
+06:26:15 SUCCESS. history-after=2
+06:30:40 POST received. guess=[porky]  history-before=0
+06:30:40 colors for turn 0 = gray,green,gray,gray,gray
+06:30:40 SUCCESS. history-after=1
+06:30:43 POST received. guess=[NULL]  history-before=0
+06:31:42 POST received. guess=[slate]  history-before=0
+06:31:42 colors for turn 0 = gray,yellow,gray,gray,yellow
+06:31:42 SUCCESS. history-after=1
+06:32:30 POST received. guess=[corny]  history-before=1
+06:32:30 colors for turn 1 = gray,gray,gray,yellow,gray
+06:32:30 SUCCESS. history-after=2
+06:33:25 POST received. guess=[biked]  history-before=2
+06:33:25 colors for turn 2 = gray,green,gray,green,gray
+06:33:25 SUCCESS. history-after=3
+06:40:45 POST received. guess=[NULL]  history-before=0
+06:49:03 POST received. guess=[NULL]  history-before=0
+06:49:04 POST received. guess=[NULL]  history-before=0
+06:49:05 POST received. guess=[NULL]  history-before=0
+06:49:12 POST received. guess=[slate]  history-before=0
+06:49:12 colors for turn 0 = green,gray,gray,green,gray
+06:49:12 SUCCESS. history-after=1
+06:51:07 POST received. guess=[honky]  history-before=1
+06:51:07 colors for turn 1 = gray,gray,gray,gray,gray
+06:51:07 SUCCESS. history-after=2
+06:52:04 POST received. guess=[NULL]  history-before=0
+06:52:15 POST received. guess=[slate]  history-before=0
+06:52:15 colors for turn 0 = yellow,gray,gray,yellow,gray
+06:52:15 SUCCESS. history-after=1
+06:52:37 POST received. guess=[honky]  history-before=1
+06:52:37 colors for turn 1 = gray,gray,gray,gray,gray
+06:52:37 SUCCESS. history-after=2
+06:53:12 POST received. guess=[suits]  history-before=2
+06:53:12 colors for turn 2 = yellow,green,gray,yellow,gray
+06:53:12 SUCCESS. history-after=3
+08:23:53 POST received. guess=[suits]  history-before=0
+08:23:53 colors for turn 0 = yellow,gray,gray,yellow,gray
+08:23:53 SUCCESS. history-after=1
+08:23:55 POST received. guess=[NULL]  history-before=0
+06:10:53 POST received. guess=[NULL]  history-before=0
+06:11:03 POST received. guess=[slate]  history-before=0
+06:11:03 colors for turn 0 = gray,yellow,gray,gray,gray
+06:11:03 SUCCESS. history-after=1
+06:11:14 POST received. guess=[porny]  history-before=1
+06:11:14 colors for turn 1 = gray,gray,yellow,gray,green
+06:11:14 SUCCESS. history-after=2
+06:44:27 POST received. guess=[porny]  history-before=0
+06:44:27 colors for turn 0 = gray,yellow,gray,gray,gray
+06:44:27 SUCCESS. history-after=1
+06:44:29 POST received. guess=[NULL]  history-before=0
+07:26:20 POST received. guess=[NULL]  history-before=0
+07:26:21 POST received. guess=[NULL]  history-before=0
+07:26:21 POST received. guess=[NULL]  history-before=0
+07:27:57 POST received. guess=[slate]  history-before=0
+07:27:57 colors for turn 0 = yellow,gray,yellow,yellow,yellow
+07:27:57 SUCCESS. history-after=1
+09:35:23 POST received. guess=[NULL]  history-before=0
+09:35:25 POST received. guess=[NULL]  history-before=0
+14:59:38 POST received. guess=[NULL]  history-before=0
+05:53:42 POST received. guess=[NULL]  history-before=0
+06:21:04 POST received. guess=[slate]  history-before=0
+06:21:04 colors for turn 0 = gray,gray,gray,green,gray
+06:21:04 SUCCESS. history-after=1
+06:22:22 POST received. guess=[porny]  history-before=1
+06:22:22 colors for turn 1 = gray,gray,gray,yellow,green
+06:22:22 SUCCESS. history-after=2
+06:23:16 POST received. guess=[unity]  history-before=2
+06:23:16 colors for turn 2 = gray,yellow,yellow,green,green
+06:23:16 SUCCESS. history-after=3
+15:08:14 POST received. guess=[unity]  history-before=0
+15:08:14 colors for turn 0 = gray,gray,gray,green,gray
+15:08:14 SUCCESS. history-after=1
+06:16:22 POST received. guess=[NULL]  history-before=0
+06:16:24 POST received. guess=[NULL]  history-before=0
+06:27:08 POST received. guess=[slate]  history-before=0
+06:27:08 colors for turn 0 = yellow,gray,gray,gray,gray
+06:27:08 SUCCESS. history-after=1
+06:27:18 POST received. guess=[porny]  history-before=1
+06:27:18 colors for turn 1 = gray,green,gray,gray,gray
+06:27:18 SUCCESS. history-after=2
+06:27:48 POST received. guess=[humid]  history-before=2
+06:27:48 colors for turn 2 = gray,yellow,gray,gray,gray
+06:27:48 SUCCESS. history-after=3
+08:46:43 POST received. guess=[humid]  history-before=0
+08:46:43 colors for turn 0 = yellow,gray,gray,gray,gray
+08:46:43 SUCCESS. history-after=1
+08:46:44 POST received. guess=[NULL]  history-before=0
+08:46:45 POST received. guess=[NULL]  history-before=0
+07:04:03 POST received. guess=[NULL]  history-before=0
+07:04:26 POST received. guess=[slate]  history-before=0
+07:04:26 colors for turn 0 = yellow,gray,gray,gray,green
+07:04:26 SUCCESS. history-after=1
+07:05:02 POST received. guess=[porny]  history-before=1
+07:05:02 colors for turn 1 = gray,gray,yellow,yellow,gray
+07:05:02 SUCCESS. history-after=2
+07:28:11 POST received. guess=[NULL]  history-before=0
+09:19:42 POST received. guess=[NULL]  history-before=0
+13:04:37 POST received. guess=[NULL]  history-before=0
+06:41:23 POST received. guess=[NULL]  history-before=0
+06:41:25 POST received. guess=[NULL]  history-before=0
+06:41:25 POST received. guess=[NULL]  history-before=0
+06:41:25 POST received. guess=[NULL]  history-before=0
+06:41:48 POST received. guess=[irate]  history-before=0
+06:41:48 colors for turn 0 = gray,gray,green,yellow,yellow
+06:41:48 SUCCESS. history-after=1
+06:43:07 POST received. guess=[munds]  history-before=1
+06:43:07 colors for turn 1 = gray,gray,gray,yellow,gray
+06:43:07 SUCCESS. history-after=2
+07:02:10 POST received. guess=[munds]  history-before=2
+07:02:10 colors for turn 2 = gray,gray,gray,gray,gray
+07:02:10 SUCCESS. history-after=3
+07:02:12 POST received. guess=[NULL]  history-before=0
+16:07:06 POST received. guess=[NULL]  history-before=0
+17:23:24 POST received. guess=[NULL]  history-before=0
+17:23:26 POST received. guess=[NULL]  history-before=0
+07:08:20 POST received. guess=[slate]  history-before=0
+07:08:20 colors for turn 0 = yellow,gray,gray,gray,gray
+07:08:20 SUCCESS. history-after=1
+07:08:39 POST received. guess=[porny]  history-before=1
+07:08:39 colors for turn 1 = yellow,gray,gray,gray,green
+07:08:39 SUCCESS. history-after=2
+07:09:36 POST received. guess=[gypsy]  history-before=2
+07:09:36 colors for turn 2 = gray,gray,yellow,yellow,green
+07:09:36 SUCCESS. history-after=3
+07:50:52 POST received. guess=[NULL]  history-before=0
+07:50:54 POST received. guess=[NULL]  history-before=0
+15:41:53 POST received. guess=[NULL]  history-before=0
+07:22:39 POST received. guess=[NULL]  history-before=0
+07:22:40 POST received. guess=[NULL]  history-before=0
+07:22:40 POST received. guess=[NULL]  history-before=0
+07:23:01 POST received. guess=[slate]  history-before=0
+07:23:01 colors for turn 0 = gray,gray,yellow,green,yellow
+07:23:01 SUCCESS. history-after=1
+07:23:10 POST received. guess=[porny]  history-before=1
+07:23:10 colors for turn 1 = gray,gray,gray,gray,gray
+07:23:10 SUCCESS. history-after=2
+07:24:01 POST received. guess=[fetta]  history-before=2
+07:24:01 colors for turn 2 = gray,yellow,yellow,green,green
+07:24:01 SUCCESS. history-after=3
+08:42:11 POST received. guess=[NULL]  history-before=0
+08:42:13 POST received. guess=[NULL]  history-before=0
+15:32:23 POST received. guess=[NULL]  history-before=0
+05:27:32 POST received. guess=[NULL]  history-before=0
+05:27:34 POST received. guess=[NULL]  history-before=0
+06:49:07 POST received. guess=[slate]  history-before=0
+06:49:07 colors for turn 0 = green,gray,gray,gray,gray
+06:49:07 SUCCESS. history-after=1
+06:50:06 POST received. guess=[shops]  history-before=1
+06:50:06 colors for turn 1 = green,gray,green,gray,gray
+06:50:06 SUCCESS. history-after=2
+06:51:14 POST received. guess=[sworn]  history-before=2
+06:51:14 colors for turn 2 = green,yellow,green,gray,yellow
+06:51:14 SUCCESS. history-after=3
+07:16:09 POST received. guess=[sworn]  history-before=0
+07:16:09 colors for turn 0 = green,gray,gray,gray,gray
+07:16:09 SUCCESS. history-after=1
+07:16:11 POST received. guess=[NULL]  history-before=0
+07:10:25 POST received. guess=[NULL]  history-before=0
+07:10:26 POST received. guess=[NULL]  history-before=0
+07:10:26 POST received. guess=[NULL]  history-before=0
+07:10:42 POST received. guess=[slate]  history-before=0
+07:10:42 colors for turn 0 = gray,gray,yellow,gray,yellow
+07:10:42 SUCCESS. history-after=1
+07:11:46 POST received. guess=[porny]  history-before=1
+07:11:46 colors for turn 1 = gray,gray,gray,yellow,gray
+07:11:46 SUCCESS. history-after=2
+07:12:25 POST received. guess=[mucid]  history-before=2
+07:12:25 colors for turn 2 = gray,gray,gray,gray,gray
+07:12:25 SUCCESS. history-after=3
+07:13:57 POST received. guess=[vegan]  history-before=3
+07:13:57 colors for turn 3 = gray,yellow,gray,yellow,green
+07:13:57 SUCCESS. history-after=4
+08:39:40 POST received. guess=[vegan]  history-before=0
+08:39:40 colors for turn 0 = gray,gray,yellow,gray,yellow
+08:39:40 SUCCESS. history-after=1
+08:39:42 POST received. guess=[NULL]  history-before=0
+16:53:36 POST received. guess=[NULL]  history-before=0
+16:58:11 POST received. guess=[NULL]  history-before=0
+16:58:12 POST received. guess=[NULL]  history-before=0
+21:52:40 POST received. guess=[slate]  history-before=0
+21:52:40 colors for turn 0 = gray,gray,gray,gray,gray
+21:52:40 SUCCESS. history-after=1
+21:52:48 POST received. guess=[porny]  history-before=1
+21:52:48 colors for turn 1 = gray,gray,gray,gray,gray
+21:52:48 SUCCESS. history-after=2
+21:56:46 POST received. guess=[NULL]  history-before=0
+21:56:48 POST received. guess=[NULL]  history-before=0
+06:17:27 POST received. guess=[arise]  history-before=0
+06:17:27 colors for turn 0 = gray,gray,gray,yellow,green
+06:17:27 SUCCESS. history-after=1
+06:18:17 POST received. guess=[ponty]  history-before=1
+06:18:17 colors for turn 1 = gray,yellow,yellow,gray,gray
+06:18:17 SUCCESS. history-after=2
+06:57:02 POST received. guess=[ponty]  history-before=0
+06:57:02 colors for turn 0 = gray,gray,gray,yellow,green
+06:57:02 SUCCESS. history-after=1
+06:57:04 POST received. guess=[NULL]  history-before=0
+06:21:52 POST received. guess=[NULL]  history-before=0
+06:35:12 POST received. guess=[irate]  history-before=0
+06:35:12 colors for turn 0 = gray,yellow,yellow,gray,yellow
+06:35:12 SUCCESS. history-after=1
+06:35:51 POST received. guess=[ponks]  history-before=1
+06:35:51 colors for turn 1 = green,gray,gray,gray,gray
+06:35:51 SUCCESS. history-after=2
+08:59:36 POST received. guess=[ponks]  history-before=0
+08:59:36 colors for turn 0 = gray,yellow,yellow,gray,yellow
+08:59:36 SUCCESS. history-after=1
+08:59:41 POST received. guess=[NULL]  history-before=0
+08:59:57 POST received. guess=[irate]  history-before=0
+08:59:57 colors for turn 0 = gray,gray,gray,yellow,green
+08:59:57 SUCCESS. history-after=1
+09:00:53 POST received. guess=[tense]  history-before=1
+09:00:53 colors for turn 1 = yellow,gray,gray,yellow,green
+09:00:53 SUCCESS. history-after=2
+09:01:30 POST received. guess=[style]  history-before=2
+09:01:30 colors for turn 2 = green,green,gray,gray,green
+09:01:30 SUCCESS. history-after=3
+06:11:24 POST received. guess=[style]  history-before=0
+06:11:24 colors for turn 0 = gray,gray,gray,yellow,green
+06:11:24 SUCCESS. history-after=1
+06:11:26 POST received. guess=[NULL]  history-before=0
+06:11:27 POST received. guess=[NULL]  history-before=0
+06:11:30 POST received. guess=[NULL]  history-before=0
+06:11:37 POST received. guess=[slate]  history-before=0
+06:11:37 colors for turn 0 = gray,gray,gray,green,gray
+06:11:37 SUCCESS. history-after=1
+06:12:26 POST received. guess=[potty]  history-before=1
+06:12:26 colors for turn 1 = gray,green,gray,green,gray
+06:12:26 SUCCESS. history-after=2
+06:13:23 POST received. guess=[munch]  history-before=2
+06:13:23 colors for turn 2 = gray,gray,gray,gray,green
+06:13:23 SUCCESS. history-after=3
+07:26:53 POST received. guess=[munch]  history-before=0
+07:26:53 colors for turn 0 = gray,gray,gray,green,gray
+07:26:53 SUCCESS. history-after=1
+07:26:55 POST received. guess=[NULL]  history-before=0
+07:31:23 POST received. guess=[slate]  history-before=0
+07:31:23 colors for turn 0 = yellow,gray,gray,gray,yellow
+07:31:23 SUCCESS. history-after=1
+07:31:56 POST received. guess=[porny]  history-before=1
+07:31:56 colors for turn 1 = gray,gray,gray,gray,green
+07:31:56 SUCCESS. history-after=2
+10:25:22 POST received. guess=[porny]  history-before=0
+10:25:22 colors for turn 0 = yellow,gray,gray,gray,yellow
+10:25:22 SUCCESS. history-after=1
+10:25:24 POST received. guess=[NULL]  history-before=0
+15:05:53 POST received. guess=[NULL]  history-before=0
+07:39:00 POST received. guess=[NULL]  history-before=0
+07:39:02 POST received. guess=[NULL]  history-before=0
+07:39:02 POST received. guess=[NULL]  history-before=0
+07:39:18 POST received. guess=[slate]  history-before=0
+07:39:18 colors for turn 0 = yellow,gray,gray,gray,green
+07:39:18 SUCCESS. history-after=1
+07:40:26 POST received. guess=[poise]  history-before=1
+07:40:26 colors for turn 1 = yellow,green,gray,green,green
+07:40:26 SUCCESS. history-after=2
+19:44:40 POST received. guess=[poise]  history-before=0
+19:44:40 colors for turn 0 = yellow,gray,gray,gray,green
+19:44:40 SUCCESS. history-after=1
+19:44:42 POST received. guess=[NULL]  history-before=0
+07:26:12 POST received. guess=[NULL]  history-before=0
+07:26:21 POST received. guess=[slate]  history-before=0
+07:26:21 colors for turn 0 = gray,green,gray,gray,yellow
+07:26:21 SUCCESS. history-after=1
+07:27:23 POST received. guess=[porny]  history-before=1
+07:27:23 colors for turn 1 = gray,gray,gray,gray,green
+07:27:23 SUCCESS. history-after=2
+08:26:53 POST received. guess=[porny]  history-before=0
+08:26:53 colors for turn 0 = gray,green,gray,gray,yellow
+08:26:53 SUCCESS. history-after=1
+08:26:55 POST received. guess=[NULL]  history-before=0
+18:18:07 POST received. guess=[NULL]  history-before=0
+20:19:25 POST received. guess=[NULL]  history-before=0
+06:56:27 POST received. guess=[NULL]  history-before=0
+07:01:50 POST received. guess=[later]  history-before=0
+07:01:50 colors for turn 0 = yellow,gray,gray,gray,gray
+07:01:50 SUCCESS. history-after=1
+07:02:39 POST received. guess=[coins]  history-before=1
+07:02:39 colors for turn 1 = gray,yellow,gray,gray,yellow
+07:02:39 SUCCESS. history-after=2
+07:36:27 POST received. guess=[NULL]  history-before=0
+07:36:45 POST received. guess=[slate]  history-before=0
+07:36:45 colors for turn 0 = gray,gray,yellow,yellow,gray
+07:36:45 SUCCESS. history-after=1
+07:37:19 POST received. guess=[porny]  history-before=1
+07:37:19 colors for turn 1 = gray,gray,gray,gray,gray
+07:37:19 SUCCESS. history-after=2
+07:38:35 POST received. guess=[match]  history-before=2
+07:38:35 colors for turn 2 = gray,green,green,green,green
+07:38:35 SUCCESS. history-after=3
+08:35:12 POST received. guess=[match]  history-before=0
+08:35:12 colors for turn 0 = gray,gray,yellow,yellow,gray
+08:35:12 SUCCESS. history-after=1
+08:35:14 POST received. guess=[NULL]  history-before=0
+15:33:40 POST received. guess=[NULL]  history-before=0
+07:07:00 POST received. guess=[slate]  history-before=0
+07:07:00 colors for turn 0 = gray,gray,gray,yellow,gray
+07:07:00 SUCCESS. history-after=1
+07:07:38 POST received. guess=[porny]  history-before=1
+07:07:38 colors for turn 1 = gray,gray,yellow,green,gray
+07:07:38 SUCCESS. history-after=2
+07:43:41 POST received. guess=[NULL]  history-before=0
+07:43:48 POST received. guess=[slate]  history-before=0
+07:43:48 colors for turn 0 = gray,gray,gray,gray,gray
+07:43:48 SUCCESS. history-after=1
+07:44:10 POST received. guess=[porny]  history-before=1
+07:44:10 colors for turn 1 = gray,green,gray,green,gray
+07:44:10 SUCCESS. history-after=2
+07:45:07 POST received. guess=[humid]  history-before=2
+07:45:07 colors for turn 2 = gray,yellow,yellow,gray,green
+07:45:07 SUCCESS. history-after=3
+07:59:33 POST received. guess=[NULL]  history-before=0
+07:59:55 POST received. guess=[chill]  history-before=0
+07:59:55 colors for turn 0 = yellow,gray,yellow,yellow,yellow
+07:59:55 SUCCESS. history-after=1
+08:03:46 POST received. guess=[licel]  history-before=1
+08:03:46 REJECT: not in dictionary
+08:05:53 POST received. guess=[NULL]  history-before=0
+08:06:09 POST received. guess=[lyric]  history-before=0
+08:06:09 colors for turn 0 = green,gray,gray,green,green
+08:06:09 SUCCESS. history-after=1
+08:06:57 POST received. guess=[NULL]  history-before=0
+08:07:23 POST received. guess=[blurb]  history-before=0
+08:07:23 colors for turn 0 = yellow,yellow,gray,gray,yellow
+08:07:23 SUCCESS. history-after=1
+08:09:12 POST received. guess=[NULL]  history-before=0
+08:09:27 POST received. guess=[quark]  history-before=0
+08:09:27 colors for turn 0 = gray,green,green,green,gray
+08:09:27 SUCCESS. history-after=1
+16:36:14 POST received. guess=[NULL]  history-before=0
+16:36:15 POST received. guess=[NULL]  history-before=0
+06:46:17 POST received. guess=[NULL]  history-before=0
+06:55:12 POST received. guess=[slate]  history-before=0
+06:55:12 colors for turn 0 = green,gray,yellow,gray,gray
+06:55:12 SUCCESS. history-after=1
+06:55:43 POST received. guess=[porny]  history-before=1
+06:55:43 colors for turn 1 = gray,gray,gray,gray,gray
+06:55:43 SUCCESS. history-after=2
+06:56:43 POST received. guess=[samba]  history-before=2
+06:56:43 colors for turn 2 = green,gray,gray,green,green
+06:56:43 SUCCESS. history-after=3
+10:35:06 POST received. guess=[samba]  history-before=0
+10:35:06 colors for turn 0 = green,gray,yellow,gray,gray
+10:35:06 SUCCESS. history-after=1
+10:35:08 POST received. guess=[NULL]  history-before=0
+10:35:08 POST received. guess=[NULL]  history-before=0
+10:35:08 POST received. guess=[NULL]  history-before=0
+06:04:35 POST received. guess=[NULL]  history-before=0
+06:17:30 POST received. guess=[slate]  history-before=0
+06:17:30 colors for turn 0 = gray,gray,gray,gray,yellow
+06:17:30 SUCCESS. history-after=1
+06:17:45 POST received. guess=[corny]  history-before=1
+06:17:45 colors for turn 1 = gray,gray,gray,gray,gray
+06:17:45 SUCCESS. history-after=2
+06:17:51 POST received. guess=[NULL]  history-before=0
+06:18:09 POST received. guess=[slate]  history-before=0
+06:18:09 colors for turn 0 = gray,gray,gray,gray,yellow
+06:18:09 SUCCESS. history-after=1
+06:18:38 POST received. guess=[corny]  history-before=1
+06:18:38 colors for turn 1 = gray,gray,yellow,gray,gray
+06:18:38 SUCCESS. history-after=2
+06:19:21 POST received. guess=[humid]  history-before=2
+06:19:21 colors for turn 2 = gray,gray,gray,yellow,gray
+06:19:21 SUCCESS. history-after=3
+06:20:36 POST received. guess=[fixer]  history-before=3
+06:20:36 colors for turn 3 = gray,green,gray,green,green
+06:20:36 SUCCESS. history-after=4
+06:27:20 POST received. guess=[NULL]  history-before=0
+06:27:28 POST received. guess=[slate]  history-before=0
+06:27:28 colors for turn 0 = gray,gray,gray,gray,yellow
+06:27:28 SUCCESS. history-after=1
+06:28:50 POST received. guess=[NULL]  history-before=0
+06:41:54 POST received. guess=[block]  history-before=0
+06:41:54 colors for turn 0 = green,gray,green,gray,green
+06:41:54 SUCCESS. history-after=1
+06:42:31 POST received. guess=[NULL]  history-before=0
+06:42:56 POST received. guess=[chump]  history-before=0
+06:42:56 colors for turn 0 = yellow,gray,green,gray,yellow
+06:42:56 SUCCESS. history-after=1
+06:43:57 POST received. guess=[NULL]  history-before=0
+06:44:09 POST received. guess=[bunch]  history-before=0
+06:44:09 colors for turn 0 = yellow,gray,yellow,yellow,gray
+06:44:09 SUCCESS. history-after=1
+07:43:42 POST received. guess=[NULL]  history-before=0
+07:43:43 POST received. guess=[NULL]  history-before=0
+16:26:52 POST received. guess=[NULL]  history-before=0
+16:33:16 POST received. guess=[NULL]  history-before=0
+16:33:17 POST received. guess=[NULL]  history-before=0
+18:06:14 POST received. guess=[NULL]  history-before=0
+21:30:16 POST received. guess=[NULL]  history-before=0
+07:17:56 POST received. guess=[NULL]  history-before=0
+07:17:58 POST received. guess=[NULL]  history-before=0
+07:17:58 POST received. guess=[NULL]  history-before=0
+07:18:10 POST received. guess=[slate]  history-before=0
+07:18:10 colors for turn 0 = gray,gray,gray,green,gray
+07:18:10 SUCCESS. history-after=1
+07:19:23 POST received. guess=[horny]  history-before=1
+07:19:23 colors for turn 1 = gray,gray,yellow,gray,green
+07:19:23 SUCCESS. history-after=2
+07:21:44 POST received. guess=[ritzy]  history-before=2
+07:21:44 colors for turn 2 = gray,gray,gray,gray,gray
+07:21:44 SUCCESS. history-after=3
+07:22:29 POST received. guess=[NULL]  history-before=0
+07:22:43 POST received. guess=[slate]  history-before=0
+07:22:43 colors for turn 0 = gray,gray,gray,yellow,gray
+07:22:43 SUCCESS. history-after=1
+07:23:12 POST received. guess=[horny]  history-before=1
+07:23:12 colors for turn 1 = gray,gray,yellow,gray,green
+07:23:12 SUCCESS. history-after=2
+07:23:40 POST received. guess=[riyzy]  history-before=2
+07:23:40 REJECT: not in dictionary
+07:24:00 POST received. guess=[ritzy]  history-before=2
+07:24:00 colors for turn 2 = green,green,green,green,green
+07:24:00 ALL GREEN – marked as solved
+07:24:00 SUCCESS. history-after=3
+07:24:11 POST received. guess=[NULL]  history-before=0
+18:09:05 POST received. guess=[NULL]  history-before=0
+08:20:53 POST received. guess=[NULL]  history-before=0
+08:34:19 POST received. guess=[slate]  history-before=0
+08:34:19 colors for turn 0 = yellow,gray,gray,gray,gray
+08:34:19 SUCCESS. history-after=1
+08:36:20 POST received. guess=[corny]  history-before=1
+08:36:20 colors for turn 1 = gray,gray,yellow,gray,green
+08:36:20 SUCCESS. history-after=2
+08:37:08 POST received. guess=[risky]  history-before=2
+08:37:08 colors for turn 2 = yellow,gray,yellow,gray,green
+08:37:08 SUCCESS. history-after=3
+10:26:18 POST received. guess=[risky]  history-before=0
+10:26:18 colors for turn 0 = yellow,gray,gray,gray,gray
+10:26:18 SUCCESS. history-after=1
+10:26:19 POST received. guess=[NULL]  history-before=0
+21:53:41 POST received. guess=[NULL]  history-before=0
+08:00:04 POST received. guess=[slate]  history-before=0
+08:00:04 colors for turn 0 = gray,gray,gray,gray,green
+08:00:04 SUCCESS. history-after=1
+08:00:05 POST received. guess=[NULL]  history-before=0
+08:00:51 POST received. guess=[borne]  history-before=1
+08:00:51 colors for turn 1 = gray,gray,gray,gray,green
+08:00:51 SUCCESS. history-after=2
+09:03:09 POST received. guess=[borne]  history-before=0
+09:03:09 colors for turn 0 = gray,gray,gray,gray,green
+09:03:09 SUCCESS. history-after=1
+09:03:10 POST received. guess=[NULL]  history-before=0
+08:55:23 POST received. guess=[NULL]  history-before=0
+08:55:35 POST received. guess=[slate]  history-before=0
+08:55:35 colors for turn 0 = green,gray,green,gray,gray
+08:55:35 SUCCESS. history-after=1
+08:57:32 POST received. guess=[NULL]  history-before=0
+08:57:51 POST received. guess=[slate]  history-before=0
+08:57:51 colors for turn 0 = green,gray,green,gray,gray
+08:57:51 SUCCESS. history-after=1
+08:58:14 POST received. guess=[conky]  history-before=1
+08:58:14 colors for turn 1 = gray,gray,gray,green,gray
+08:58:14 SUCCESS. history-after=2
+05:29:33 POST received. guess=[conky]  history-before=0
+05:29:33 colors for turn 0 = green,gray,green,gray,gray
+05:29:33 SUCCESS. history-after=1
+05:29:36 POST received. guess=[NULL]  history-before=0
+05:54:41 POST received. guess=[slate]  history-before=0
+05:54:41 colors for turn 0 = gray,gray,yellow,gray,gray
+05:54:41 SUCCESS. history-after=1
+05:55:46 POST received. guess=[horny]  history-before=1
+05:55:46 colors for turn 1 = yellow,green,gray,gray,gray
+05:55:46 SUCCESS. history-after=2
