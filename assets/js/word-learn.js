@@ -1,6 +1,14 @@
 /**
  * word-learn.js - Client-side interaction logic
  * (Telemetry completely removed – now handled server-side)
+ *
+ * Final version with all fixes:
+ * - permanent readonly + inputmode=none (no Android soft keyboard)
+ * - no .focus() calls from virtual keyboard
+ * - physical keyboard handled at document level
+ * - active row identified by .active-row class
+ * - robust color cycling in Solve mode
+ * - correct auto-scroll only when real history exists
  */
 
 document.addEventListener('DOMContentLoaded', () => {
@@ -24,57 +32,27 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     });
 
-    const rows = document.querySelectorAll('.word-row');
-    const activeRowIndex = Array.from(rows).findIndex(row =>
-        row.querySelector('.letter-box:not([readonly])') !== null
-    );
-
-    if (activeRowIndex === -1 || activeRowIndex >= 6) return;
-
-    const inputs = rows[activeRowIndex].querySelectorAll('.letter-box');
-
-    // Focus first empty box
-    if (inputs.length > 0 && activeRowIndex === 0) {
-        inputs[0].focus();
+    // ---------- helpers ----------
+    function getActiveInputs() {
+        const activeRow = document.querySelector('.word-row.active-row');
+        if (!activeRow) return [];
+        return Array.from(activeRow.querySelectorAll('.letter-box'));
     }
 
-    // Physical keyboard
-    inputs.forEach((input, index) => {
-        input.addEventListener('input', (e) => {
-            if (e.target.value.length >= 1) {
-                e.target.value = e.target.value.charAt(0).toUpperCase();
-                if (index < inputs.length - 1) {
-                    inputs[index + 1].focus();
-                }
-            }
-        });
-
-        input.addEventListener('keydown', (e) => {
-            if (e.key === 'Backspace') {
-                if (e.target.value.length === 0 && index > 0) {
-                    inputs[index - 1].focus();
-                    inputs[index - 1].value = '';
-                    e.preventDefault();
-                }
-            }
-            if (e.key === 'Enter') {
-                e.preventDefault();
-                submitIfComplete();
-            }
-        });
-    });
-
-    // Virtual keyboard
+    // ---------- Virtual keyboard ----------
     document.querySelectorAll('.key').forEach(keyButton => {
         keyButton.addEventListener('click', (e) => {
             e.preventDefault();
+            if (document.body.dataset.solved === '1') return;
+
             const action = keyButton.getAttribute('data-key');
+            const inputs = getActiveInputs();
+            if (inputs.length === 0) return;
 
             if (action === 'delete') {
                 for (let i = inputs.length - 1; i >= 0; i--) {
                     if (inputs[i].value !== '') {
                         inputs[i].value = '';
-                        inputs[i].focus();
                         break;
                     }
                 }
@@ -91,36 +69,101 @@ document.addEventListener('DOMContentLoaded', () => {
             for (let i = 0; i < inputs.length; i++) {
                 if (inputs[i].value === '') {
                     inputs[i].value = letter;
-                    if (i < inputs.length - 1) {
-                        inputs[i + 1].focus();
-                    }
                     break;
                 }
             }
         });
     });
 
-    // Solver mode: cycle colors
-    document.body.addEventListener('click', (e) => {
-        if (e.target.matches('.letter-box[data-clickable="true"]')) {
-            const box = e.target;
-            const r = box.getAttribute('data-row');
-            const c = box.getAttribute('data-col');
-            const hidden = document.getElementById(`color-${r}-${c}`);
-            if (!hidden) return;
+    // ---------- Physical keyboard ----------
+    document.addEventListener('keydown', (e) => {
+        if (document.body.dataset.solved === '1') return;
 
-            const cycle = ['gray', 'green', 'yellow'];
-            let currentIdx = cycle.indexOf(hidden.value);
-            let nextIdx = (currentIdx + 1) % cycle.length;
-            let nextState = cycle[nextIdx];
+        if (e.target.tagName === 'INPUT' && !e.target.classList.contains('letter-box')) {
+            return;
+        }
 
-            box.classList.remove('state-gray', 'state-yellow', 'state-green');
-            box.classList.add(`state-${nextState}`);
-            hidden.value = nextState;
+        const inputs = getActiveInputs();
+        if (inputs.length === 0) return;
+
+        if (e.key === 'Enter') {
+            e.preventDefault();
+            submitIfComplete();
+            return;
+        }
+
+        if (e.key === 'Backspace') {
+            e.preventDefault();
+            for (let i = inputs.length - 1; i >= 0; i--) {
+                if (inputs[i].value !== '') {
+                    inputs[i].value = '';
+                    break;
+                }
+            }
+            return;
+        }
+
+        if (/^[a-zA-Z]$/.test(e.key)) {
+            e.preventDefault();
+            const letter = e.key.toUpperCase();
+            for (let i = 0; i < inputs.length; i++) {
+                if (inputs[i].value === '') {
+                    inputs[i].value = letter;
+                    break;
+                }
+            }
         }
     });
 
-    // Suggestions toggle
+    // ---------- Solver mode: cycle colors ----------
+    function cycleColor(box) {
+        if (!box || !box.classList.contains('letter-box')) return;
+
+        const r = box.getAttribute('data-row');
+        const c = box.getAttribute('data-col');
+        const hidden = document.getElementById(`color-${r}-${c}`);
+        if (!hidden) return;
+
+        const cycle = ['gray', 'green', 'yellow'];
+        const currentIdx = cycle.indexOf(hidden.value);
+        const nextIdx = (currentIdx + 1) % cycle.length;
+        const nextState = cycle[nextIdx];
+
+        box.classList.remove('state-gray', 'state-yellow', 'state-green');
+        box.classList.add(`state-${nextState}`);
+        hidden.value = nextState;
+    }
+
+    function setupColorCycling() {
+        document.querySelectorAll('.letter-box[data-clickable="true"]').forEach(box => {
+            box.style.pointerEvents = 'auto';
+            box.style.cursor = 'pointer';
+
+            ['click', 'pointerdown', 'touchstart', 'mousedown'].forEach(evt => {
+                box.addEventListener(evt, (e) => {
+                    e.preventDefault();
+                    e.stopPropagation();
+                    cycleColor(box);
+                }, true);
+            });
+        });
+
+        // Fallback on the row
+        const activeRow = document.querySelector('.word-row.active-row');
+        if (activeRow) {
+            activeRow.addEventListener('click', (e) => {
+                const box = e.target.closest('.letter-box[data-clickable="true"]');
+                if (box) {
+                    e.preventDefault();
+                    cycleColor(box);
+                }
+            }, true);
+        }
+    }
+
+    setupColorCycling();
+
+    // ---------- Suggestions toggle ----------
     const toggleBtn = document.getElementById('toggle-suggestions-btn');
     const predictionsContent = document.getElementById('predictions-content');
 
@@ -148,9 +191,14 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
-    // Auto-scroll to suggestions
+    // ---------- Auto-scroll to suggestions (only when real history exists) ----------
     const panel = document.getElementById('predictions');
-    if (panel && activeRowIndex > 0 && localStorage.getItem('hideSuggestions') !== 'true') {
+    const completedRows = document.querySelectorAll('.word-row:not(.active-row)');
+    const hasRealHistory = Array.from(completedRows).some(row => {
+        return Array.from(row.querySelectorAll('.letter-box')).some(box => box.value.trim() !== '');
+    });
+
+    if (panel && hasRealHistory && localStorage.getItem('hideSuggestions') !== 'true') {
         setTimeout(() => {
             panel.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
         }, 100);
@@ -160,7 +208,7 @@ document.addEventListener('DOMContentLoaded', () => {
 // ===== GLOBAL HELPERS =====
 
 function syncCurrentGuess() {
-    const activeRow = document.querySelector('.word-row .letter-box:not([readonly])')?.closest('.word-row');
+    const activeRow = document.querySelector('.word-row.active-row');
     if (!activeRow) return '';
 
     let word = '';
@@ -203,4 +251,3 @@ function triggerReset() {
     const form = document.getElementById('wordle-form');
     if (form) form.submit();
 }
-

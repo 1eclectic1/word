@@ -53,10 +53,6 @@
     border-color: var(--color-green) !important;
 }
 
-/* Prevent native mobile keyboard on readonly boxes */
-.letter-box[readonly] {
-    pointer-events: none;
-}
 .stats-card {
     background-color: #ffffff;
     border: 3px solid #000000;
